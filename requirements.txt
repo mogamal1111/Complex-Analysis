@@ -1,0 +1,6 @@
+numpy
+matplotlib
+sympy
+scipy
+librosa
+Pillow

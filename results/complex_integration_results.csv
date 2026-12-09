@@ -1,0 +1,7 @@
+Function,Contour,Numerical Real,Numerical Imaginary,Exact Real,Exact Imaginary,Absolute Error
+f(z) = z,Straight line,0.0,1.0,0.0,1.0,0.0
+f(z) = z,Piecewise linear,0.0,1.0,0.0,1.0,0.0
+f(z) = z,Parabolic,-3.122502256758253e-17,1.0,0.0,1.0,3.122502256758253e-17
+f(z) = conjugate(z),Straight line,1.0,0.0,1.0,0.0,0.0
+f(z) = conjugate(z),Piecewise linear,1.0,1.0,1.0,1.0,0.0
+f(z) = conjugate(z),Parabolic,1.0,0.33333333333333337,1.0,0.3333333333333333,5.551115123125783e-17
