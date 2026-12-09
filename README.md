@@ -149,6 +149,4 @@ All eight scripts were executed successfully in the merged project using a non-i
 - SymPy calculus: https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html
 - Librosa documentation: https://librosa.org/doc/latest/index.html
 
-## Project contributions
 
-Part 2 and Part 5 were developed as separate contributions to the group report and combined into this repository. The supplied audio and image are retained as project inputs. Their original ownership and licensing are not established by the supplied files; verify permission before public redistribution.
